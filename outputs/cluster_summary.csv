@@ -1,0 +1,8 @@
+cluster_id,size,n_placed,n_not_placed,placement_rate,label_entropy,inconsistency,is_mixed,majority_label
+3,31,14,17,0.4516,0.9932,0.9932,True,Not Placed
+6,16,9,7,0.5625,0.9887,0.9887,True,Placed
+2,29,17,12,0.5862,0.9784,0.9784,True,Placed
+0,28,17,11,0.6071,0.9666,0.9666,True,Placed
+1,50,18,32,0.36,0.9427,0.9427,True,Not Placed
+5,43,14,29,0.3256,0.9103,0.9103,True,Not Placed
+4,18,4,14,0.2222,0.7642,0.7642,True,Not Placed
